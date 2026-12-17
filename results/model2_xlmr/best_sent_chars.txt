@@ -1,0 +1,1 @@
+franco_norm=False lr=2e-05 val_f1=0.7531
