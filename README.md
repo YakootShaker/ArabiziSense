@@ -54,6 +54,10 @@ ArabiziSense/
 ├── docs/
 │   └── PROJECT_SPEC.md                    # Complete Option 1 specification & rubric
 │
+├── app/
+│   ├── app.py                             # Interactive Streamlit app (Analyze Text, Compare Models, Upload File)
+│   └── inference.py                       # VRAM-safe lazy inference engine for Models 1, 2, 3 & normalizers
+│
 ├── scripts/
 │   ├── self_annotation_helper.py          # Prepare annotation sheets, validate labels, compute Cohen's kappa
 │   └── evaluate_self_annotated.py         # Evaluate Models 1, 2, 3 + normalizers on self-annotated OOD test set
@@ -92,6 +96,20 @@ pip install -r requirements.txt
 
 Run notebooks in order (`01` → `05`). For `04_model2_xlmr.ipynb` and `05_model3_multitask.ipynb`, a GPU with ≥16 GB VRAM (e.g., Google Colab T4 / L4 / A100) is recommended.
 
+### Interactive Streamlit App (Bonus 5.1)
+
+Launch the interactive web application wired to all 3 trained models:
+
+```bash
+streamlit run app/app.py
+```
+
+Features:
+- **Analyze Text:** Word-level LID chips with switch-point (`⚡`) markers, Franco / `AR_ENGLISH` normalization toggle, Model 1 Seq2Seq transliteration, sentiment confidence bars, and user feedback logging (`app/feedback_log.csv`).
+- **Compare Models:** Runs the same input across Model 1, Model 2, and Model 3 with sentiment/token agreement summary and token-level disagreement breakdown.
+- **Upload File:** Batch analysis of `.txt` or `.csv` files with downloadable results CSV.
+- **VRAM-Safe Engine:** Lazy-loads heavy XLM-R models one at a time in FP16 so it runs smoothly on 4 GB GPUs (`~554 MB` for Model 3, `~1.1 GB` for Model 2, `~16 MB` for Model 1).
+
 ---
 
 ## Academic Integrity & Disclosures
@@ -100,10 +118,11 @@ Run notebooks in order (`01` → `05`). For `04_model2_xlmr.ipynb` and `05_model
 
 ---
 
-## Remaining Deliverables
+## Project Checklist
 - [x] Data exploration, leak-free splits, and Franco/dialect/AR-English normalization (`01`, `02`)
 - [x] Model 1: Pure PyTorch Transformer + Seq2Seq normalizer (`03`)
 - [x] Model 2: Fine-tuned XLM-R + character features (`04`)
 - [x] Model 3: Multitask XLM-R + unified 3-model comparison (`05`)
-- [x] Self-annotated sample (`data/self_annotated/sentences.csv`, `tokens.csv`, Cohen's $\kappa$, and 3-model OOD evaluation in `results/self_annotated_eval/`)
+- [x] Self-annotated sample (`data/self_annotated/` — 51 posts, 850 tokens, Cohen's $\kappa$, and 3-model OOD evaluation — also satisfies **Bonus 5.3 Dataset Release**)
+- [x] Interactive Streamlit web application connected to all 3 trained models (`app/app.py` — **Bonus 5.1**)
 - [ ] 8-section written report, presentation slides, and live demo
