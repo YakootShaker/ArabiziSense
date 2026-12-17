@@ -1,0 +1,990 @@
+﻿text,label,source
+نفسي اروح beach بس عندي اجتماع كمان شوية,negative,sesa_aug
+نفسي go للبحر بس عندي meeting كمان شوية,negative,sesa_aug
+ليش ما نروح mall بعدين we can grab something to eat ?,neutral,sesa_aug
+ليش ما go mall بعدين we can grab something to eat ?,neutral,sesa_aug
+انا today اشتغلت كثير projects واكتشفت انو i need a break .,negative,sesa_aug
+انا going to the مول with my friends عشان نشتري ملابس for the party .,neutral,sesa_aug
+انا going to the mall with my اصحاب عشان نشتري clothes for the party .,neutral,sesa_aug
+كم مرة went to the new mall ؟,neutral,sesa_aug
+كم very went to the new mall ؟,neutral,sesa_aug
+اليوم عندي meeting important in the afternoon .,neutral,sesa_aug
+انا going mall later عشان buy some جديد احذية .,neutral,sesa_aug
+today راح نسوي presentation عن sustainable development .,neutral,sesa_aug
+وش رايكم go مول بعد الدوام ؟,neutral,sesa_aug
+والله the فيلم كان مرة awesome !,positive,sesa_aug
+today روحت للشركة and i was really productive !,positive,sesa_aug
+خلينا go mall ، they have ممتاز offers today .,neutral,sesa_aug
+today مرة busy وما لحقت اسوي anything fun .,negative,sesa_aug
+اليوم very busy وما لحقت اسوي anything ممتع .,negative,sesa_aug
+انا went to the مول واليوم كان مزدحم جدا .,negative,sesa_aug
+امس كنت tired جدا because i worked late .,negative,sesa_aug
+yesterday كنت tired very because i worked late .,negative,sesa_aug
+sure ، i will help you with that في اقرب time ممكن .,neutral,sesa_aug
+انا going to the store ابي اشتري some مشتريات قبل ما يقفلون .,neutral,sesa_aug
+today عندي meeting مع ال الفريق الساعة اربع .,neutral,sesa_aug
+today عندي اجتماع مع ال team الساعة اربع .,neutral,sesa_aug
+اليوم i went to the مول مع اصحابي و we watched a جديد movie .,neutral,sesa_aug
+اليوم i went to the مول مع اصحابي و we watched a new فيلم .,neutral,sesa_aug
+yesterday عندنا اجتماع بالمكتب عشان نناقش project الجديد .,neutral,sesa_aug
+صراحة كنت متاخرة today because of the زحمة .,negative,sesa_aug
+صراحة كنت متاخرة today عشان of the زحمة .,negative,sesa_aug
+today عندي meeting مهم very وكمان after we finish عندي شوية tasks .,neutral,sesa_aug
+today عندي اجتماع important مره وكمان after we finish عندي شوية tasks .,neutral,sesa_aug
+انا رايح mall because i need to buy new ملابس .,neutral,sesa_aug
+انا going للمول because i need to buy جديد ملابس .,neutral,sesa_aug
+sure ، let's meet at the café الساعة ٧ .,neutral,sesa_aug
+الشيء اللي احب اسويه في weekend is to relax and watch some movies with my عائلة .,positive,sesa_aug
+اليوم الجو كان very حار in riyadh !,negative,sesa_aug
+today weather كان very حار in riyadh !,negative,sesa_aug
+"خلاص , we'll meet up بكرة عند coffee .",neutral,sesa_aug
+"خلاص , we'll meet up tomorrow عند coffee .",neutral,sesa_aug
+اليوم الجو كان very حار والمكيف ما work .,negative,sesa_aug
+today weather كان جدا hot والمكيف ما اشتغل .,negative,sesa_aug
+"انا دايما احب to try new things , عشان life قصيرة .",positive,sesa_aug
+"انا دايما احب to try جديد things , عشان life قصيرة .",positive,sesa_aug
+انا اليوم حاسس كتير stress من work .,negative,sesa_aug
+انا today حاسس كتير stress من work .,negative,sesa_aug
+اليوم weather nice ونقدر نروح for a walk in the park .,positive,sesa_aug
+today الجو nice ونقدر go for a walk in the park .,positive,sesa_aug
+انا اليوم going to the مول مع friends to buy some ملابس .,neutral,sesa_aug
+اليوم i need to finish some important شغل قبل ما اروح .,neutral,sesa_aug
+"انا busy اليوم , عندي اجتماع مع manager بعد الظهر .",neutral,sesa_aug
+تري المعمول هنا is فعلا tasty .,positive,sesa_aug
+اكيد ، كنت ادرس و suddenly i realized i forgot my notes at البيت .,negative,sesa_aug
+sure ، كنت study و suddenly i realized i forgot my notes at home .,negative,sesa_aug
+today الجو كان perfect لدرجة ما احد يبغي يجلس في home .,positive,sesa_aug
+today weather كان perfect لدرجة ما احد يبغي يجلس في البيت .,positive,sesa_aug
+today i decided to go to the مول with my friends عشان نتسوق ونشوف movie جديد .,neutral,sesa_aug
+اليوم i decided to go to the مول with my اصحاب عشان نتسوق ونشوف movie جديد .,neutral,sesa_aug
+انا today مره busy ، عندي meeting مع المدير later .,neutral,sesa_aug
+انا today very مشغول ، عندي اجتماع مع manager later .,neutral,sesa_aug
+اليوم it's really حار برا .,negative,sesa_aug
+today it's فعلا hot برا .,negative,sesa_aug
+مرات احس الوقت يركض بسرعة when i'm busy with شغل .,neutral,sesa_aug
+امس في work كان meeting كتير long وممل .,negative,sesa_aug
+امس في الدوام كان اجتماع كتير long وممل .,negative,sesa_aug
+sure اليوم الجو is amazing في الرياض .,positive,sesa_aug
+اكيد today weather is رائع في الرياض .,positive,sesa_aug
+project new فعلا challenging بس احنا متحمسين .,positive,sesa_aug
+yesterday كنت بروح للمول بس my car broke down فجاة .,negative,sesa_aug
+yesterday كنت بروح للمول بس my سيارة broke down فجاة .,negative,sesa_aug
+اليوم went the جديد mall وكان مرة حلو .,positive,sesa_aug
+اليوم went the جديد مول وكان very حلو .,positive,sesa_aug
+اليوم i have a اجتماع بالليل .,neutral,sesa_aug
+today i have a اجتماع بالليل .,neutral,sesa_aug
+اليوم كان مره hectic في office !,negative,sesa_aug
+"اليوم الجو hot , so we decided to stay indoors .",negative,sesa_aug
+"اليوم weather حار , so we decided to stay indoors .",negative,sesa_aug
+اليوم كان جدا busy في work والمشاريع ما تخلص !,negative,sesa_aug
+اليوم كان very busy في الدوام والمشاريع ما تخلص !,negative,sesa_aug
+today عندي interview مع شركة جديدة بخصوص my career development .,neutral,sesa_aug
+today عندي interview مع شركة new بخصوص my career development .,neutral,sesa_aug
+تري ال weekend هذا very مشغول ، ما عندي time اسوي اي شيء .,negative,sesa_aug
+تري ال الويكند هذا مرة busy ، ما عندي time اسوي اي شيء .,negative,sesa_aug
+today بعد المدرسة ، we're going to the مول .,neutral,sesa_aug
+هادي الفكرة مو very كويسة لانها complicates الامور .,negative,sesa_aug
+والله كانت weekend so much fun !,positive,sesa_aug
+والله كانت الويكند so much ممتع !,positive,sesa_aug
+اليوم i visited the new mall والديكور كان ممتاز very !,positive,sesa_aug
+اليوم i visited the جديد mall والديكور كان great جدا !,positive,sesa_aug
+طيب ، بجيب ال groceries بعدين go للبيت .,neutral,sesa_aug
+ما اقدر go work اليوم بسبب traffic .,negative,sesa_aug
+honestly ، ال weekend كانت جدا مريحة بالمزرعة .,positive,sesa_aug
+هادي idea genius ، انا very impressed !,positive,sesa_aug
+اليوم دايما احس ان my productivity level is فعلا high .,positive,sesa_aug
+اليوم الميتينج كان very productive والحمدلله الشباب كانوا جدا cooperative .,positive,sesa_aug
+اليوم الميتينج كان مره productive والحمدلله الشباب كانوا very cooperative .,positive,sesa_aug
+رح نمشي to the محل عشان نشتري groceries for the week .,neutral,sesa_aug
+انا today saw movie very nice at the cinema .,positive,sesa_aug
+انا اليوم شفت movie very حلو at the cinema .,positive,sesa_aug
+"sure راح اكون there by 6 o'clock , لا تشيل هم .",neutral,sesa_aug
+"اليوم كان very حلو , i had so much ممتع with my friends .",positive,sesa_aug
+"اليوم كان very nice , i had so much ممتع with my friends .",positive,sesa_aug
+شفت الفيلم new ؟ wow ، كان very رهيب !,positive,sesa_aug
+saw الفيلم الجديد ؟ wow ، كان مره رهيب !,positive,sesa_aug
+انا مرة تعبان بس لازم اخلص هالشغل tonight .,negative,sesa_aug
+اكيد ، انا going mall بعد الظهر if you wanna join me .,neutral,sesa_aug
+اكيد ، انا رايح mall بعد الظهر if you wanna join me .,neutral,sesa_aug
+امس كان عندي اجتماع مع ال الفريق وتحس everything was so productive .,positive,sesa_aug
+yesterday كان عندي اجتماع مع ال الفريق وتحس everything was so productive .,positive,sesa_aug
+والله ، كنت بدرس حق الامتحان بس i got distracted by a youtube video .,negative,sesa_aug
+today في المكتب كان عندنا meeting وكان nice و productive .,positive,sesa_aug
+today في office كان عندنا اجتماع وكان nice و productive .,positive,sesa_aug
+yesterday كنت في الرياض and it was an amazing experience .,positive,sesa_aug
+انا دايما احب go to the مول بعد الدوام .,positive,sesa_aug
+اليوم finished my project قبل الموعد المحدد !,positive,sesa_aug
+today عندي اجتماع مع الفريق في office الساعة 3 .,neutral,sesa_aug
+today عندي meeting مع team في office الساعة 3 .,neutral,sesa_aug
+اليوم عندي اجتماع مع ال team حقنا بالشركة .,neutral,sesa_aug
+today عندي اجتماع مع ال الفريق حقنا بالشركة .,neutral,sesa_aug
+today كنت thinking about going to the mall بعد work .,neutral,sesa_aug
+today كنت thinking about going to the مول بعد work .,neutral,sesa_aug
+ايش رايك go ال mall بعدين نجيب شاي ؟,neutral,sesa_aug
+ايش رايك نروح ال مول بعدين نجيب شاي ؟,neutral,sesa_aug
+اليوم عندي meeting مع manager ، and i'm a bit nervous .,negative,sesa_aug
+today عندي اجتماع مع manager ، and i'm a bit nervous .,negative,sesa_aug
+حاس انه my day is going to be مشغول بس ان شاء الله everything goes well .,positive,sesa_aug
+والله يا شباب i'm not sure اذا بنقدر finish project today .,negative,sesa_aug
+والله يا شباب i'm not sure اذا بنقدر نخلص project today .,negative,sesa_aug
+"today فعلا كان so exhausting , وما اتخيل بكره افضل .",negative,sesa_aug
+وحشني ال vibes حق beach .,neutral,sesa_aug
+انا كنت at the mall و شفت a جديد محل مفتوح .,neutral,sesa_aug
+انا كنت at the مول و شفت a new محل مفتوح .,neutral,sesa_aug
+تري الفكرة حقته كان فعلا impressive .,positive,sesa_aug
+انا very tired اليوم ، ما قدرت انام كويس .,negative,sesa_aug
+انا مرة تعبان اليوم ، ما قدرت انام كويس .,negative,sesa_aug
+today meeting في المكتب مع team الجديد .,neutral,sesa_aug
+yesterday انا رحت market with my friends وحنا انبسطنا كثير .,positive,sesa_aug
+انا going للمول today عشان buy بعض الاشياء للبيت .,neutral,sesa_aug
+انا حابب اروح ال مول بعد الظهر علشان فيه عروض مرة حلوة today .,positive,sesa_aug
+انا حابب go ال مول بعد الظهر علشان فيه عروض مرة حلوة اليوم .,positive,sesa_aug
+تري the جديد movie مره حلو لازم تشوفه !,positive,sesa_aug
+تري the جديد فيلم مره nice لازم تشوفه !,positive,sesa_aug
+اليوم عندي اجتماع important with the مشروع team بعد الظهر .,neutral,sesa_aug
+today عندي meeting important with the مشروع الفريق بعد الظهر .,neutral,sesa_aug
+انا today كنت feeling so happy لاني saw friends in the café .,positive,sesa_aug
+today اجتماع مع الفريق كان مره productive والحمدلله .,positive,sesa_aug
+today اجتماع مع team كان مره productive والحمدلله .,positive,sesa_aug
+تري حجزت لك تذاكر لل weekend عشان نشوف the new فيلم .,neutral,sesa_aug
+تري حجزت لك تذاكر لل الويكند عشان نشوف the جديد فيلم .,neutral,sesa_aug
+انا very مشغول اليوم ، فما اقدر go ال mall معاكم .,negative,sesa_aug
+انا very busy today ، فما اقدر اروح ال مول معاكم .,negative,sesa_aug
+لما رجعت home ، i found out انه ما في كهرباء .,negative,sesa_aug
+انا اليوم went to the mall مع friend حسن,neutral,sesa_aug
+انا today went to the mall مع friend حسن,neutral,sesa_aug
+انا اليوم i went to the mall واشتريت some جديد clothes .,neutral,sesa_aug
+انا today i went to the مول واشتريت some جديد ملابس .,neutral,sesa_aug
+والله يا احمد ، your report كان great !,positive,sesa_aug
+i can't believe ما رحت السوق yesterday عشان كنت مشغول with work all day .,negative,sesa_aug
+i can't believe ما went السوق yesterday عشان كنت مشغول with work all day .,negative,sesa_aug
+والله انا مره تعبان اليوم .,negative,sesa_aug
+والله انا very تعبان اليوم .,negative,sesa_aug
+restaurant new كان very زحمة yesterday .,negative,sesa_aug
+restaurant new كان جدا زحمة امس .,negative,sesa_aug
+والله yesterday كان عندي project مره hard .,negative,sesa_aug
+today كان عندي meeting مرة مهم مع ال الفريق في office .,neutral,sesa_aug
+اليوم كان عندي meeting مرة important مع ال الفريق في office .,neutral,sesa_aug
+ما نقدر نطلع today because the weather is too bad .,negative,sesa_aug
+ما نقدر نطلع today عشان the weather is too bad .,negative,sesa_aug
+انا صراحة احب the coffee in that café لانها very delicious و the atmosphere هناك so relaxing .,positive,sesa_aug
+خلينا نجتمع tomorrow morning عشان نخلص المشروع بسرعة .,neutral,sesa_aug
+خلينا نجتمع بكرة morning عشان finish project بسرعة .,neutral,sesa_aug
+"el مطعم 3ando reviews 7elwa, bas el experience beta3ty kanet 3adeya w mesh kfaya a7kom",neutral,franco_synthetic_aug
+today كان الاجتماع في مكتب الجديد .,neutral,sesa_aug
+yesterday كنت في ال mall وشفت friend ، قلت له let's grab قهوة !,neutral,sesa_aug
+انا today was فعلا good لان weather كان perfect .,positive,sesa_aug
+احتاج go market بعد ال meeting .,neutral,sesa_aug
+انا مرة hungry ودي eat something delicious .,neutral,sesa_aug
+sure ، انا رايح المول عشان buy some groceries .,neutral,sesa_aug
+اكيد ، انا going mall عشان اشتري some مشتريات .,neutral,sesa_aug
+انا اليوم رحت market and i found some really good deals علي الملابس .,neutral,sesa_aug
+انا اليوم went market and i found some فعلا good deals علي الملابس .,neutral,sesa_aug
+today i’m feeling really tired ، بس لازم اشتغل .,negative,sesa_aug
+اليوم i’m feeling فعلا تعبان ، بس must اشتغل .,negative,sesa_aug
+خليت ال سيارة في ال garage عشان كانت الدنيا حر .,neutral,sesa_aug
+today نحتاج finish ال مشروع لانه ال deadline بكره .,neutral,sesa_aug
+"اليوم weather مره nice , so let's go to the park .",positive,sesa_aug
+"اليوم الجو مره nice , so let's go to the park .",positive,sesa_aug
+yesterday كان عندي اجتماع مع manager الجديد وناقشنا بعض المشاريع المستقبلية .,neutral,sesa_aug
+اكيد today احنا going to the mall عشان buy بعض الهدايا .,neutral,sesa_aug
+انا رحت to the store عشان i needed بعض الاشياء for عشاء .,neutral,sesa_aug
+انا دايما احب اروح to the park واخذ لي coffee .,positive,sesa_aug
+"today i have so much work to do , ما ادري كيف رح اخلصه كله .",negative,sesa_aug
+اليوم انا really excited اننا بنروح cinema بالليل .,positive,sesa_aug
+ليش ما نروح لل mall بعدين نمر علي ال قهوة shop ؟,neutral,sesa_aug
+ليش ما نروح لل مول بعدين نمر علي ال قهوة shop ؟,neutral,sesa_aug
+today i want to try a new restaurant اللي فتح قريب مني .,neutral,sesa_aug
+اليوم i want to try a جديد مطعم اللي فتح قريب مني .,neutral,sesa_aug
+اليوم انا جدا excited عشان بروح ال concert مع friends .,positive,sesa_aug
+اليوم انا very excited عشان بروح ال concert مع friends .,positive,sesa_aug
+انا فاضي today ، so let's go to the مول .,neutral,sesa_aug
+انا فاضي today ، so let's go to the mall .,neutral,sesa_aug
+انا مره تعبان اليوم بعد الشغل الطويل .,negative,sesa_aug
+انا very tired today بعد work الطويل .,negative,sesa_aug
+انا very hungry وما عندي اي idea وش ابي اكل .,negative,sesa_aug
+انا very جوعان وما عندي اي idea وش ابي eat .,negative,sesa_aug
+اليوم انا super مشغول وما اعتقد اني اخلص كل الشغل .,negative,sesa_aug
+today انا super مشغول وما اعتقد اني اخلص كل الشغل .,negative,sesa_aug
+yesterday حضرت a really interesting concert in الرياض .,positive,sesa_aug
+sure ، i'm ready to start the project بس محتاج منك شوية تفاصيل .,neutral,sesa_aug
+اكيد ، i'm ready to start the مشروع بس محتاج منك شوية تفاصيل .,neutral,sesa_aug
+party كانت amazing والناس كانوا very friendly .,positive,sesa_aug
+والله امس كنت في the mall وكانت الاسعار very عالية .,negative,sesa_aug
+والله امس كنت في the مول وكانت الاسعار مرة عالية .,negative,sesa_aug
+ليش ما نروح mall اليوم بعد work ؟,neutral,sesa_aug
+ليش ما نروح مول اليوم بعد الشغل ؟,neutral,sesa_aug
+انا رحت to the مول yesterday عشان buy some new shoes .,neutral,sesa_aug
+انا رحت to the mall yesterday عشان اشتري some جديد shoes .,neutral,sesa_aug
+انا today كنت مره تعبان ، so i decided to take a break .,negative,sesa_aug
+انا اليوم كنت مره tired ، so i decided to take a break .,negative,sesa_aug
+بكرة عندي meeting مع ال مدير واحتاج اجهز presentation quickly .,neutral,sesa_aug
+tomorrow عندي meeting مع ال مدير واحتاج اجهز presentation بسرعة .,neutral,sesa_aug
+today after شغل بنروح المول we can have dinner there .,neutral,sesa_aug
+today after شغل بنروح mall we can have dinner there .,neutral,sesa_aug
+wow ، المطعم اليوم كان very crowded ، ما قدرنا نحجز طاولة .,negative,sesa_aug
+wow ، restaurant today كان جدا crowded ، ما قدرنا نحجز طاولة .,negative,sesa_aug
+yesterday كان عندي اجتماع في office وكل الاشياء كانت تمام .,positive,sesa_aug
+انا اليوم i have a lot of work بس رح احاول اخلص quickly .,neutral,sesa_aug
+انا today i have a lot of شغل بس رح احاول اخلص بسرعة .,neutral,sesa_aug
+today حروح مع اصحابي to the mall .,neutral,sesa_aug
+اليوم حروح مع friends to the مول .,neutral,sesa_aug
+.هلا ، how are you doing today ؟,neutral,sesa_aug
+جاتني idea crazy بس حلوة .,positive,sesa_aug
+خلصت work اليوم ، so i’m gonna relax الحين .,positive,sesa_aug
+finished work today ، so i’m gonna relax now .,positive,sesa_aug
+today ال الويكند بروح mall واتسوق مع صديقاتي .,neutral,sesa_aug
+والله it's such a hectic day ما صار عندي time اخذ break .,negative,sesa_aug
+انا احب drinking قهوة كل صباح لانه wake me up .,positive,sesa_aug
+انا احب learning جديد things every day في life .,positive,sesa_aug
+انا احب learning new things every day في life .,positive,sesa_aug
+yesterday رحت market and i found a really حلو قهوة shop .,positive,sesa_aug
+امس went للسوق and i found a فعلا nice قهوة shop .,positive,sesa_aug
+انا كنت at the مول امس and شريت new احذية .,neutral,sesa_aug
+انا كنت at the mall امس and شريت جديد احذية .,neutral,sesa_aug
+انا going للسوبرماركت بس still need to finish my report first .,neutral,sesa_aug
+went لل مول عشان اشتري a جديد pair of احذية اللي شفتها last week .,neutral,sesa_aug
+place هذا very crowded ، مافي مكان نوقف car .,negative,sesa_aug
+اليوم i'm feeling so tired بسبب work الكثير .,negative,sesa_aug
+انا احب اروح للمطعم عشان the food is amazing .,positive,sesa_aug
+انا احب go للمطعم عشان the food is رائع .,positive,sesa_aug
+اليوم مره حلو عشان the weather is just perfect .,positive,sesa_aug
+today مره nice عشان the weather is just perfect .,positive,sesa_aug
+i can't wait to ازور الرياض لانه weather there is رائع in the winter .,positive,sesa_aug
+اليوم كنت ابغي go للسوق بس كان عندي الكثير of work to finish .,neutral,sesa_aug
+تراني very happy انك جيت today !,positive,sesa_aug
+انا حاب اروح to the مول عشان buy some new clothes .,neutral,sesa_aug
+انا حاب اروح to the مول عشان اشتري some new clothes .,neutral,sesa_aug
+انا رايح market and then i'll meet my friends .,neutral,sesa_aug
+انا رايح market and then i'll meet my اصحاب .,neutral,sesa_aug
+انا اليوم رايحة ال mall عشان اشتري شوية stuff حق party .,neutral,sesa_aug
+انا اليوم رايحة ال مول عشان buy شوية stuff حق party .,neutral,sesa_aug
+"el احذية kanet nafs el sora, bas ba3d kam sa3a el wearing ba2a mo3eb w mesh practical",negative,franco_synthetic_aug
+ما تاخرت بس لان كنت stuck في ال زحمة .,negative,sesa_aug
+today كان عندي اجتماع في office وبعدها رحنا نتعشي في restaurant new .,neutral,sesa_aug
+انا very جوعان وما اقدر اركز .,negative,sesa_aug
+امس كان احسن day في life !,positive,sesa_aug
+yesterday كان احسن day في life !,positive,sesa_aug
+انا very جوعان ، فين نقدر نلقي a good مطعم ?,neutral,sesa_aug
+والله اليوم كان يوم hectic ، والشغل كان مرره overwhelming.,negative,sesa_aug
+والله اليوم كان day hectic ، والشغل كان مرره overwhelming.,negative,sesa_aug
+انا بحب اتعلم جديد skills كل يوم .,positive,sesa_aug
+لابس traditional thobe today عشان عندنا formal event بالجامعة .,neutral,sesa_aug
+"etfaragt 3ala el فيلم w kont motawe2a3 7aga akbar b kteer 3ashan el hype. el acting kan kwayes, bas el story nafsha ma7aseshtesh enha worth kol el wa2t da.",negative,franco_synthetic_aug
+اليوم عندي meeting مع ال الفريق عشان نراجع ال project progress .,neutral,sesa_aug
+today عندي اجتماع مع ال team عشان نراجع ال project progress .,neutral,sesa_aug
+يا جماعة ، let's meet up at the café بعد work .,neutral,sesa_aug
+المسا اشتريت a new car من الوكالة وعندي plans to go on a road trip tomorrow .,neutral,sesa_aug
+المسا اشتريت a جديد سيارة من الوكالة وعندي plans to go on a road trip بكرة .,neutral,sesa_aug
+انا very hungry وما ادري ايش eat .,neutral,sesa_aug
+كنت في ال مول yesterday وشفت اشياء very cool .,positive,sesa_aug
+تصدق والله امس i was completely exhausted من الدوام .,negative,sesa_aug
+تصدق والله امس i was completely exhausted من work .,negative,sesa_aug
+تري ال weekend الجاي راح نروح لكافي new بالمول .,neutral,sesa_aug
+ما راح اقدر اجي today لانو عندي اجتماع مهم في الشغل .,neutral,sesa_aug
+ما راح اقدر اجي اليوم لانو عندي اجتماع مهم في work .,neutral,sesa_aug
+today قررت اروح to the mall after work .,neutral,sesa_aug
+انا اليوم كنت جدا مشغول ، ما قدرت اشوفك .,negative,sesa_aug
+انا today كنت جدا مشغول ، ما قدرت اشوفك .,negative,sesa_aug
+انا كنت بالجيم امس and it was really crowded .,negative,sesa_aug
+انا كنت بالجيم امس and it was فعلا crowded .,negative,sesa_aug
+sure راح اكون هناك on time بس تاكد انك تحجز لي تذكرة .,neutral,sesa_aug
+الدوام اليوم كان مشغول والصراحة تعبنا كثير .,negative,sesa_aug
+اليوم الجو was فعلا حلو .,positive,sesa_aug
+today الجو was فعلا nice .,positive,sesa_aug
+المشروع new وما توقعنا يكون بهذا النجاح ، it's فعلا impressive how fast it's growing .,positive,sesa_aug
+project new وما توقعنا يكون بهذا النجاح ، it's فعلا impressive how fast it's growing .,positive,sesa_aug
+اذا انت تسوي your best في life راح تلقي النجاح,positive,sesa_aug
+"today الجو كان مرة حلو , بس unfortunately i had to stay indoors .",negative,sesa_aug
+"اليوم الجو كان very nice , بس unfortunately i had to stay indoors .",negative,sesa_aug
+اليوم i went to the سوق with my friends عشان نشتري بعض الاشياء الجديدة .,neutral,sesa_aug
+اليوم i went to the سوق with my اصحاب عشان buy بعض الاشياء new .,neutral,sesa_aug
+هوا weather اليوم رائع ، ما توقعت يكون كذا .,positive,sesa_aug
+تري i'm فعلا تعبان very today .,negative,sesa_aug
+el shanta shakl gamed w bethmel el لابتوب kwayes. bas el zip bta3 el gayb el ganebi 3ateel shwaya w beyet3aleq. momken tab2a monasba lelly beyestakhdemha 3ady bas msh l travel taweel.,neutral,franco_synthetic_aug
+"ma7abetsh el جديد update awy, mesh 3ashan shaklo, bas 3ashan 7agat kont basta3melha bshola ba2et ma5beya fe menus. momken a3tad 3aleha, bas delwa2ty ana shayfa enha as3ab.",negative,franco_synthetic_aug
+ما عندي وقت اخلص project اليوم .,negative,sesa_aug
+ما عندي time اخلص project today .,negative,sesa_aug
+والله كان الزحمة crazy في الراشد مول today .,negative,sesa_aug
+والله كان traffic crazy في الراشد مول today .,negative,sesa_aug
+انا بروح لل mall بعد الشغل عشان اشتري بعض ال مشتريات .,neutral,sesa_aug
+انا بروح لل مول بعد work عشان اشتري بعض ال مشتريات .,neutral,sesa_aug
+انا خلاص تعبت من studying كل day .,negative,sesa_aug
+finished شغلي وقررت to go out for عشاء .,neutral,sesa_aug
+ما عندي اي plans today .,neutral,sesa_aug
+انا اليوم رحت to the mall وشريت some جديد clothes .,neutral,sesa_aug
+انا today رحت to the mall وشريت some new ملابس .,neutral,sesa_aug
+restaurant دا مرره زحمة today !,negative,sesa_aug
+restaurant دا مرره traffic today !,negative,sesa_aug
+"ودي اسافر في الصيف , but i don't have enough وقت .",negative,sesa_aug
+اليوم اجتماع عندنا جدا important فلازم نكون كلنا on time .,neutral,sesa_aug
+today اجتماع عندنا very important فلازم نكون كلنا on وقت .,neutral,sesa_aug
+yesterday رحت mall واشتريت a new jacket .,neutral,sesa_aug
+yesterday went المول واشتريت a new jacket .,neutral,sesa_aug
+اكيد ، let's meet after work ونحكي تفاصيل project .,neutral,sesa_aug
+sure ، let's meet after work ونحكي تفاصيل المشروع .,neutral,sesa_aug
+انا today جدا تعبان عشان i didn't sleep well last night .,negative,sesa_aug
+انا today very تعبان عشان i didn't sleep well last night .,negative,sesa_aug
+امس كنت في المول واشتريت a جديد pair of احذية .,neutral,sesa_aug
+yesterday كنت في mall واشتريت a جديد pair of shoes .,neutral,sesa_aug
+وينك ما جيت ال الويكند ؟,neutral,sesa_aug
+اكيد ، انا رايح mall later today عشان buy some جديد clothes .,neutral,sesa_aug
+اكيد ، انا going mall later today عشان buy some new ملابس .,neutral,sesa_aug
+ليش ما go للموفيز بعد school ؟ it’s a ممتاز idea !,positive,sesa_aug
+today كان جدا exhausting وصعب التركيز بالشغل .,negative,sesa_aug
+اليوم كان جدا exhausting وصعب التركيز بالشغل .,negative,sesa_aug
+اليوم weather كان really nice بالمرة .,positive,sesa_aug
+today الجو كان فعلا nice بالمرة .,positive,sesa_aug
+sure ، خليني اخلص هذا task وبعدين نتكلم .,neutral,sesa_aug
+امس كان عندي a فعلا ممتاز وقت في coffee .,positive,sesa_aug
+امس كان عندي a فعلا great وقت في coffee .,positive,sesa_aug
+وش رايك نسوي dinner بعدين go للسينما ؟,neutral,sesa_aug
+وش رايك نسوي عشاء بعدين نروح للسينما ؟,neutral,sesa_aug
+والله i can't believe كيف weather حر اليوم !,negative,sesa_aug
+متي راح تجي عشان i need to talk to you وكمان تجيب معاك الكتاب ؟,neutral,sesa_aug
+today كان الجو حار ، so we decided to go to the البحر .,neutral,sesa_aug
+والله الجو اليوم perfect ، must نطلع و نستمتع .,positive,sesa_aug
+والله الجو today perfect ، لازم نطلع و نستمتع .,positive,sesa_aug
+انا كنت going to the سوق علشان buy some fresh vegetables .,neutral,sesa_aug
+اليوم كان جدا busy بالشغل وما finished اي شيء !,negative,sesa_aug
+اليوم كان جدا مشغول بالشغل وما خلصت اي شيء !,negative,sesa_aug
+اليوم انا feeling really tired ، ما اقدر اروح work .,negative,sesa_aug
+اليوم انا feeling really تعبان ، ما اقدر go الدوام .,negative,sesa_aug
+honestly ، انا very excited للمشروع الجديد حقنا .,positive,sesa_aug
+weekend الجاي بنروح beach عشان نعمل some jet skiing .,neutral,sesa_aug
+الويكند الجاي بنروح beach عشان نعمل some jet skiing .,neutral,sesa_aug
+انا اليوم went to the mall واشتريت جديد احذية .,neutral,sesa_aug
+انا today went to the mall واشتريت جديد shoes .,neutral,sesa_aug
+اليوم عندنا اجتماع الساعة 3 في ال office .,neutral,sesa_aug
+today عندنا meeting الساعة 3 في ال مكتب .,neutral,sesa_aug
+yesterday كنا رايحين للمول وشفنا a really cool shop .,positive,sesa_aug
+yesterday كنا رايحين mall وشفنا a فعلا cool shop .,positive,sesa_aug
+انا مرة جوعان today وما عندي time اطبخ .,negative,sesa_aug
+انا كنت at the مول و شفت friend القديم اللي ما شفته for years .,positive,sesa_aug
+انا كنت at the مول و saw صديقي القديم اللي ما شفته for years .,positive,sesa_aug
+انا اليوم حاس اني really تعبان فقررت اني اخذ nap شوي .,negative,sesa_aug
+انا today حاس اني really tired فقررت اني اخذ nap شوي .,negative,sesa_aug
+واو ، هذي الفكرة are فعلا interesting !,positive,sesa_aug
+خلصت project حقي و i feel really proud !,positive,sesa_aug
+today i went to the mall and اشتريت بعض الملابس الجديدة .,neutral,sesa_aug
+اليوم i went to the مول and اشتريت بعض الملابس new .,neutral,sesa_aug
+رح go mall later اليوم .,neutral,sesa_aug
+رح اروح mall later اليوم .,neutral,sesa_aug
+ما تقدر تروح للدوام today عشان your car is broken .,negative,sesa_aug
+ما تقدر تروح work اليوم عشان your سيارة is broken .,negative,sesa_aug
+اليوم ماراح اقدر اجي لان عندي اجتماع مهم في office .,neutral,sesa_aug
+امس كنت busy very وما قدرت finish ال report اللي مطلوب مني .,negative,sesa_aug
+امس كنت مشغول مرة وما قدرت اخلص ال report اللي مطلوب مني .,negative,sesa_aug
+انا بسوي this مشروع عشان it's really important for my career .,neutral,sesa_aug
+sure اليوم راح اكون جدا busy مع الشغل .,neutral,sesa_aug
+sure today راح اكون very مشغول مع work .,neutral,sesa_aug
+honestly ، فيه traffic جامد اليوم وما اظن اننا هنقدر نوصل on time .,negative,sesa_aug
+بصراحة ، فيه traffic جامد اليوم وما اظن اننا هنقدر نوصل on وقت .,negative,sesa_aug
+today عندي اجتماع مع manager في office بعد الظهر .,neutral,sesa_aug
+وصلت school late لانه زحمة في الطريق .,negative,sesa_aug
+yesterday كنا في المول وشفت friend قديم ما شفته من زمان .,neutral,sesa_aug
+yesterday كنا في المول وشفت صديق قديم ما شفته من زمان .,neutral,sesa_aug
+تري meeting اليوم جدا important فلازم نكون on time .,neutral,sesa_aug
+تري اجتماع اليوم very important فلازم نكون on وقت .,neutral,sesa_aug
+اليوم i decided go علي الكورنيش واستمتع بالجو الجميل .,positive,sesa_aug
+اليوم weather كان very nice في الظهران .,positive,sesa_aug
+انا قررت اشتري a جديد laptop اليوم .,neutral,sesa_aug
+انا قررت buy a new لابتوب today .,neutral,sesa_aug
+الويكند الجاي بنسافر للخبر with the عائلة .,neutral,sesa_aug
+"انا today مشغول at work , فممكن نتكلم later ؟",neutral,sesa_aug
+"انا today busy at شغل , فممكن نتكلم later ؟",neutral,sesa_aug
+yesterday كنت driving around الرياض وما توقعت the زحمة يكون بهذا الزحمة .,negative,sesa_aug
+today كنت busy وما رجعت البيت الا متاخر .,negative,sesa_aug
+today كنت مشغول وما رجعت البيت الا متاخر .,negative,sesa_aug
+ما عندي time to finish the project today .,negative,sesa_aug
+ما عندي time to finish the مشروع اليوم .,negative,sesa_aug
+اكيد ، خلينا go mall عشان في there’s a big sale today .,neutral,sesa_aug
+والله يافلان ، the meeting كان very productive بس must نشوف ال follow-up actions .,positive,sesa_aug
+اليوم i have too many meetings ومشغول very .,neutral,sesa_aug
+"اليوم i’m feeling super تعبان , ما اقدر اركز .",negative,sesa_aug
+انا going للمول بعدين i'll meet you at the café .,neutral,sesa_aug
+خلاص ، انا جوعان وما فيني انتظر ، متي بناكل ؟,negative,sesa_aug
+انا today بروح مول after work مع اصحابي .,neutral,sesa_aug
+انا today بروح مول after شغل مع اصحابي .,neutral,sesa_aug
+انا كنت في market ، and then i saw ali .,neutral,sesa_aug
+"والله it's really hot اليوم , مو قادر اتحمل !",negative,sesa_aug
+انا very hungry لاني ما اكلت شيء اليوم .,negative,sesa_aug
+انا مرة جوعان لاني ما اكلت شيء اليوم .,negative,sesa_aug
+today كان عندي meeting مع المدير وكان جدا مفيد .,positive,sesa_aug
+اليوم كان عندي meeting مع manager وكان very مفيد .,positive,sesa_aug
+خليت شنطتي في السيارة لان المول كان زحمة very .,negative,sesa_aug
+بسوي to-do list حقي بعد ال اجتماع .,neutral,sesa_aug
+: بدات اشتغل on my جديد project والموضوع very exciting لانه something i've been passionate about for years,positive,sesa_aug
+: بدات work on my new project والموضوع very exciting لانه something i've been passionate about for years,positive,sesa_aug
+امس كنت رايح mall عشان اشتري some new shoes .,neutral,sesa_aug
+yesterday كنت going المول عشان buy some new احذية .,neutral,sesa_aug
+اليوم الاجتماع كان رائع وصراحة استفدنا كثير !,positive,sesa_aug
+today my friends رايحين للسينما .,neutral,sesa_aug
+واو ، الجو today perfect للشوي !,positive,sesa_aug
+واو ، weather today perfect للشوي !,positive,sesa_aug
+المكان كان زحمة وبصراحة ما كنت comfortable هناك .,negative,sesa_aug
+اليوم كان عندي اجتماع مع المدير وقررنا نبدا المشروع الجديد الاسبوع الجاي .,neutral,sesa_aug
+today كان عندي meeting مع المدير وقررنا نبدا المشروع الجديد الاسبوع الجاي .,neutral,sesa_aug
+yesterday كان عندنا meeting بالليل وخلصنا كل work الحمدلله .,positive,sesa_aug
+امس كان عندنا اجتماع بالليل وخلصنا كل الشغل الحمدلله .,positive,sesa_aug
+yesterday انسدت الطرق بسبب the heavy rain .,negative,sesa_aug
+اليوم رايح المول عشان i need to buy some مشتريات .,neutral,sesa_aug
+today going mall عشان i need to buy some groceries .,neutral,sesa_aug
+"انا very تعبان اليوم , i couldn't sleep at all last night .",negative,sesa_aug
+اليوم بعد الشغل راح go نلعب bowling مع ال friends .,neutral,sesa_aug
+today بعد work راح go نلعب bowling مع ال اصحاب .,neutral,sesa_aug
+yesterday كنا في mall وعجبني هداك الستايل modern مرة .,positive,sesa_aug
+امس كنا في mall وعجبني هداك الستايل modern مرة .,positive,sesa_aug
+"اليوم , رايح ازور اهلي because it's been a long وقت .",neutral,sesa_aug
+"اليوم , going ازور اهلي عشان it's been a long وقت .",neutral,sesa_aug
+امس رحت to the mall مع friends .,neutral,sesa_aug
+امس went to the mall مع friends .,neutral,sesa_aug
+finished work اليوم ، feel so exhausted !,negative,sesa_aug
+خلصت work today ، feel so exhausted !,negative,sesa_aug
+"اليوم بدري شفت my friend في mall , وما قدرنا نسوي shopping عشان it was too crowded .",negative,sesa_aug
+"اليوم بدري saw my صديق في المول , وما قدرنا نسوي shopping عشان it was too زحمة .",negative,sesa_aug
+كان ودي go ال beach ، بس الجو حار very اليوم .,negative,sesa_aug
+كان ودي go ال البحر ، بس weather hot very today .,negative,sesa_aug
+اليوم في الشغل كنت really busy وما لحقت finish tasks المطلوبة مني .,negative,sesa_aug
+today في الشغل كنت really مشغول وما لحقت اخلص tasks المطلوبة مني .,negative,sesa_aug
+"i'm فعلا جوعان , وش رايكم نطلب بيتزا tonight ?",neutral,sesa_aug
+انا must ادرس للامتحان tomorrow .,neutral,sesa_aug
+انا must ادرس للامتحان بكرة .,neutral,sesa_aug
+sure ، انا today رايح mall because i need some new ملابس .,neutral,sesa_aug
+انا رايح لل mall tomorrow عشان فيه sale رهيب .,positive,sesa_aug
+انا going لل mall tomorrow عشان فيه sale amazing .,positive,sesa_aug
+today قررت اني buy a new phone لانه حقي صار قديم .,neutral,sesa_aug
+today قررت اني اشتري a جديد جوال لانه حقي صار قديم .,neutral,sesa_aug
+هادي coffee شوب is my favorite place to study .,positive,sesa_aug
+انا اليوم عندي اجتماع مع ال team بعد ال lunch .,neutral,sesa_aug
+انا today عندي meeting مع ال team بعد ال lunch .,neutral,sesa_aug
+كنت في mall و i forgot to buy milk للاسف .,negative,sesa_aug
+yesterday روحت mall ، وكان فيه amazing عروض .,positive,sesa_aug
+امس روحت mall ، وكان فيه amazing عروض .,positive,sesa_aug
+اليوم عندي اجتماع مع ال الفريق عالساعة ثمانية .,neutral,sesa_aug
+today i’m going to the mall بعد الظهر .,neutral,sesa_aug
+اليوم i’m going to the مول بعد الظهر .,neutral,sesa_aug
+اليوم رح اروح to the mall واشتري some new ملابس .,neutral,sesa_aug
+اليوم رح go to the مول واشتري some جديد clothes .,neutral,sesa_aug
+ودي go to the جديد restaurant اللي فتح قريب من بيتنا .,neutral,sesa_aug
+اليوم الكلاس كان online والمحتوي كان جدا great .,positive,sesa_aug
+today الكلاس كان online والمحتوي كان very ممتاز .,positive,sesa_aug
+والله today كان اجتماع very مفيد .,positive,sesa_aug
+انا رايح to the store اشتري بعض مشتريات اليوم .,neutral,sesa_aug
+انا going to the محل اشتري بعض groceries اليوم .,neutral,sesa_aug
+انا going to the store to get some groceries قبل ما يصكر .,neutral,sesa_aug
+انا going to the محل to get some groceries قبل ما يصكر .,neutral,sesa_aug
+والله اليوم كان جدا مشغول بس الحمد لله .,neutral,sesa_aug
+انا مرة hungry بس ما عندي time اطبخ شي .,negative,sesa_aug
+انا مرة جوعان بس ما عندي وقت اطبخ شي .,negative,sesa_aug
+honestly ، انا ما اقدر buy هذه car لانها too expensive .,negative,sesa_aug
+. الجو اليوم so حلو ما شاء الله,positive,sesa_aug
+. الجو today so nice ما شاء الله,positive,sesa_aug
+انا very جوعان وما فيه اي مطاعم مفتوحة الان .,negative,sesa_aug
+‏شفت الشوز new اللي اشتريته من mall ؟ it's so comfortable !,positive,sesa_aug
+‏شفت الشوز new اللي اشتريته من المول ؟ it's so comfortable !,positive,sesa_aug
+اليوم عندي meeting الساعة 3 العصر في office .,neutral,sesa_aug
+today عندي اجتماع الساعة 3 العصر في المكتب .,neutral,sesa_aug
+تفاجات لما شفت ال traffic كان جدا traffic اليوم .,negative,sesa_aug
+تفاجات لما شفت ال traffic كان very traffic اليوم .,negative,sesa_aug
+today الجو مرة حار ، so i'm staying inside .,negative,sesa_aug
+today الجو very hot ، so i'm staying inside .,negative,sesa_aug
+اليوم the weather was فعلا nice في جدة .,positive,sesa_aug
+today the الجو was فعلا nice في جدة .,positive,sesa_aug
+today كان اجتماع very long ومعظمه كان boring .,negative,sesa_aug
+كنت today في المكتب وطلبت قهوة من المقهي القريب .,neutral,sesa_aug
+yesterday كنا في مول و فجاة صار power outage !,neutral,sesa_aug
+"today i'm feeling super تعبان , ما نمت كويس last night .",negative,sesa_aug
+اليوم work كان too stressful بصراحة .,negative,sesa_aug
+today work كان too stressful honestly .,negative,sesa_aug
+اليوم كنت في the supermarket واشتريت some مشتريات .,neutral,sesa_aug
+والله اليوم كان عندي meeting في المكتب وكان very productive .,positive,sesa_aug
+والله today كان عندي اجتماع في office وكان very productive .,positive,sesa_aug
+انا دايما احب to travel كل سنة with my عائلة .,positive,sesa_aug
+انا رايح to the mall مع friends after work .,neutral,sesa_aug
+انا going to the مول مع اصحابي after work .,neutral,sesa_aug
+كان عندي اجتماع today morning بس ما قدرت احضره لانو كنت tired .,negative,sesa_aug
+كان عندي اجتماع اليوم morning بس ما قدرت احضره لانو كنت tired .,negative,sesa_aug
+انا كنت في market and i found the perfect dress for the party .,positive,sesa_aug
+today saw movie كان فعلا amazing واعتقد انك حتستمتع بيه .,positive,sesa_aug
+انا رايح المول بكرة عشان اشتري some new shoes .,neutral,sesa_aug
+انا رايح mall بكرة عشان اشتري some جديد shoes .,neutral,sesa_aug
+اليوم كان عندي meeting مع ال manager وكان very productive .,positive,sesa_aug
+today كان عندي meeting مع ال مدير وكان very productive .,positive,sesa_aug
+today عندي final exam ومره متوتر !,negative,sesa_aug
+اليوم عندي meeting important في المكتب ، ان شاء الله الامور تمشي smoothly .,positive,sesa_aug
+اليوم عندي meeting important في office ، ان شاء الله الامور تمشي smoothly .,positive,sesa_aug
+انا going اجيب some مشتريات from the محل .,neutral,sesa_aug
+هيا نروح للمول عشان i want to buy some جديد ملابس .,neutral,sesa_aug
+هيا go mall عشان i want to buy some جديد ملابس .,neutral,sesa_aug
+"today i feel like studying , بس عندي كثير مشاغل .",negative,sesa_aug
+نسيت البيزنس ميتينغ عشان كنت مشغول طول today .,negative,sesa_aug
+today عندي meeting مع المدير حقنا حول ال new project اللي بنشتغل عليه .,neutral,sesa_aug
+today عندي اجتماع مع manager حقنا حول ال جديد مشروع اللي بنشتغل عليه .,neutral,sesa_aug
+احتاج buy new laptop لان old one صار بطيء مرة .,negative,sesa_aug
+احتاج buy جديد لابتوب لان old one صار بطيء مرة .,negative,sesa_aug
+اليوم work كان جدا stressful بصراحة .,negative,sesa_aug
+اليوم work كان very stressful بصراحة .,negative,sesa_aug
+اليوم كان very مشغول في المكتب ، ما قدرت even اخذ break .,negative,sesa_aug
+party كانت amazing امس .,positive,sesa_aug
+الحفلة كانت رائع امس .,positive,sesa_aug
+اليوم الجو كان perfect ، قررنا go للبحر بعد الشغل .,positive,sesa_aug
+today weather كان perfect ، قررنا go beach بعد work .,positive,sesa_aug
+ما قدرت اكمل work because my لابتوب crashed .,negative,sesa_aug
+والله امس كان الشغل مره صعب ، بس الحمدلله finished everything on time .,positive,sesa_aug
+والله امس كان الشغل very صعب ، بس الحمدلله finished everything on time .,positive,sesa_aug
+صراحة الموڤي كان great بكل المقاييس ، بس ال ending شوي predictable .,positive,sesa_aug
+انا بروح to the market عشان buy بعض groceries .,neutral,sesa_aug
+today رح ازور friend في الرياض to catch up and have dinner with him .,neutral,sesa_aug
+انا مرة tired اليوم وما عندي اي motivation work .,negative,sesa_aug
+انا مرة tired today وما عندي اي motivation اشتغل .,negative,sesa_aug
+"el جوال stand shaklo gamed w el makad kwayes lel table. el mawad elly sona3 minha tab3an teb2a metina. bas ba3d shahrein el sprinj bta3 el shad btewda3 mesh zabet w el mobile beyo2a3, fa da 5atar wa mesh hastamer feh.",negative,franco_synthetic_aug
+honestly ، project هذا مرة interesting واحتاج اركز عليه اكثر .,positive,sesa_aug
+honestly ، project هذا very interesting واحتاج اركز عليه اكثر .,positive,sesa_aug
+حسيت ان weather كان too حار عشان نسوي باربكيو today .,negative,sesa_aug
+yesterday كنت بذاكر في الجامعة وفجاة teacher سالني سؤال hard .,negative,sesa_aug
+yesterday كنت بذاكر في الجامعة وفجاة teacher سالني سؤال صعب .,negative,sesa_aug
+تصدق ما قدرت اركز في الميتينج today because i didn't sleep well last night .,negative,sesa_aug
+تصدق ما قدرت اركز في الميتينج today عشان i didn't sleep well last night .,negative,sesa_aug
+امس كان عندي interview في الشركة new .,neutral,sesa_aug
+yesterday كان عندي interview في الشركة new .,neutral,sesa_aug
+today عندي meeting في office بس بعدين بروح الكافيه .,neutral,sesa_aug
+"امس , رحت لمطعم وشفت there was a جديد menu .",neutral,sesa_aug
+تري project هذا very important ونحتاج نخلصه بسرعة .,neutral,sesa_aug
+تري البروجكت هذا very important ونحتاج نخلصه quickly .,neutral,sesa_aug
+place كان crowded والموسيقي كانت مرة loud .,negative,sesa_aug
+place كان crowded والموسيقي كانت very loud .,negative,sesa_aug
+امس كنت في المول ، وفجاة شفت my old school صديق هناك !,neutral,sesa_aug
+امس كنت في المول ، وفجاة saw my old school صديق هناك !,neutral,sesa_aug
+اليوم كان عندي اجتماع مع المدير واخذنا قرار new strategy للشركة .,neutral,sesa_aug
+today كان عندي meeting مع manager واخذنا قرار new strategy للشركة .,neutral,sesa_aug
+يلا go للمول ونشوف the جديد فيلم .,neutral,sesa_aug
+يلا go mall ونشوف the جديد movie .,neutral,sesa_aug
+انا كنت في ال مول ولقيت حار deal علي electronics .,neutral,sesa_aug
+"خلاص ، i'm so تعبان today , ما اقدر اروح .",negative,sesa_aug
+"خلاص ، i'm so tired today , ما اقدر go .",negative,sesa_aug
+بصراحة ، كان الميتنج today productive جدا .,positive,sesa_aug
+honestly ، كان الميتنج today productive very .,positive,sesa_aug
+sure الاسبوع الجاي we’re going on a road trip .,neutral,sesa_aug
+yesterday كنت في ال mall وقابلت friend ، he was so surprised to see me .,neutral,sesa_aug
+today i have a lot of meetings وما اعرف كيف بخلص كل شيء .,negative,sesa_aug
+كان عندي meeting important today بس نسيته completely .,negative,sesa_aug
+كان عندي meeting important اليوم بس نسيته completely .,negative,sesa_aug
+today الجو كان very hot وما اتحملنا نطلع .,negative,sesa_aug
+today weather كان جدا hot وما اتحملنا نطلع .,negative,sesa_aug
+yesterday كنت في المول وشفت my old school صديق .,neutral,sesa_aug
+والله ، today كان day مره busy وما كان في time for a break .,negative,sesa_aug
+والله ، today كان day very busy وما كان في time for a break .,negative,sesa_aug
+انا going to the mall بعدين نروح ناكل .,neutral,sesa_aug
+انا رايح to the mall بعدين go eat .,neutral,sesa_aug
+i can't wait to travel بس must finish work الاول .,neutral,sesa_aug
+بصراحة المكان كان رائع وكل الناس كانوا very friendly .,positive,sesa_aug
+بصراحة المكان كان amazing وكل الناس كانوا very friendly .,positive,sesa_aug
+"اول ما خلصت شغلي , i decided to go out for عشاء .",neutral,sesa_aug
+الحفلة كانت رائع والاجواء كانت مرة حماس !,positive,sesa_aug
+اليوم عندي important meeting في office .,neutral,sesa_aug
+today عندي important اجتماع في المكتب .,neutral,sesa_aug
+تري the weather today مره حار !,negative,sesa_aug
+بالعادة i go to the سوق on weekends عشان اشتري الاشياء اللي احتاجها for the upcoming week .,neutral,sesa_aug
+امس كنت جدا tired وما قدرت اكمل work .,negative,sesa_aug
+yesterday كنت very تعبان وما قدرت اكمل work .,negative,sesa_aug
+انا today went to the mall with my friends عشان نشتري some new clothes .,neutral,sesa_aug
+انا today went to the mall with my اصحاب عشان buy some new ملابس .,neutral,sesa_aug
+go للمول بعدين we can grab some coffee ؟,neutral,sesa_aug
+go للمول بعدين we can grab some قهوة ؟,neutral,sesa_aug
+انا كنت at the park with my friends بعدين went ناكل something sweet .,neutral,sesa_aug
+انا كنت at the park with my اصحاب بعدين رحنا eat something sweet .,neutral,sesa_aug
+ما اقدر اروح للنادي اليوم because i have a lot of work .,negative,sesa_aug
+ما اقدر go للنادي اليوم عشان i have a lot of work .,negative,sesa_aug
+مين يبي يروح to the مول اليوم ؟,neutral,sesa_aug
+مين يبي يروح to the mall today ؟,neutral,sesa_aug
+اليوم قررت go لل مول عشان اشتري بعض الاشياء for the upcoming trip .,neutral,sesa_aug
+today قررت اروح لل mall عشان اشتري بعض الاشياء for the upcoming trip .,neutral,sesa_aug
+انا كنت امس في ال مول وشفت friend اللي ما شفته من زمان .,positive,sesa_aug
+انا كنت yesterday في ال mall وشفت friend اللي ما شفته من زمان .,positive,sesa_aug
+today الجو كان hot so i decided to stay indoors واسترخي .,neutral,sesa_aug
+انا دايما اكون excited لما go جدة .,positive,sesa_aug
+والله ، ال weekend هذا كان very حماس !,positive,sesa_aug
+امس i went to the mall وفجاة i saw an old صديق ما شفته من زمان .,neutral,sesa_aug
+yesterday i went to the mall وفجاة i saw an old friend ما شفته من زمان .,neutral,sesa_aug
+today قضيت time ممتع مع ال family في ال mall .,positive,sesa_aug
+اليوم قضيت time fun مع ال عائلة في ال مول .,positive,sesa_aug
+last weekend went beach we had a great time وسوينا شواء with اصحاب .,positive,sesa_aug
+sure ، let’s meet after lunch بس خلينا نتفق علي الوقت .,neutral,sesa_aug
+sure ، let’s meet after lunch بس خلينا نتفق علي time .,neutral,sesa_aug
+والله ، كان يوم طويل في the office ، ما finished الشغل الا الساعة 8 .,negative,sesa_aug
+والله ، كان day long في the office ، ما خلصت الشغل الا الساعة 8 .,negative,sesa_aug
+انا ما عندي شغل اليوم بس اشغل netflix واريح .,neutral,sesa_aug
+تري الكتاب this one very fun .,positive,sesa_aug
+sure ، خليني احاول : the الجو اليوم كان very hot وصار must نشغل التكييف .,neutral,sesa_aug
+today كنت at the mall وشفت a really cool jacket .,neutral,sesa_aug
+"اليوم الجو was really nice , واحنا قررنا نروح beach for a picnic .",positive,sesa_aug
+"today الجو was فعلا nice , واحنا قررنا go للبحر for a picnic .",positive,sesa_aug
+اليوم i went to the مول with my friends وشرينا اغراض جديدة .,neutral,sesa_aug
+today i went to the mall with my اصحاب وشرينا اغراض جديدة .,neutral,sesa_aug
+انا today حاس انه my energy levels شوي منخفضة .,negative,sesa_aug
+والله هالمكان very amazing خصوصا في الليل !,positive,sesa_aug
+اليوم i’m فعلا tired وما اقدر go work .,negative,sesa_aug
+اليوم i’m فعلا تعبان وما اقدر go work .,negative,sesa_aug
+تري mall today كان زحمة بالحيل ، مو لاقية parking ابدا !,negative,sesa_aug
+اليوم حسيت اني so تعبان وما قدرت اركز .,negative,sesa_aug
+today حسيت اني so تعبان وما قدرت اركز .,negative,sesa_aug
+اليوم i have a lot of شغل بس المعنويات ممتازة .,positive,sesa_aug
+today i have a lot of شغل بس المعنويات ممتازة .,positive,sesa_aug
+great ! اليوم عندنا meeting مع ال team الساعة ثلاث .,neutral,sesa_aug
+ممتاز ! اليوم عندنا اجتماع مع ال الفريق الساعة ثلاث .,neutral,sesa_aug
+انا go office every day by 8 am .,neutral,sesa_aug
+اليوم كان زحمة في ال traffic ، وصراحة ما قدرت اوصل ال اجتماع on time .,negative,sesa_aug
+اليوم كان زحمة في ال زحمة ، وصراحة ما قدرت اوصل ال اجتماع on وقت .,negative,sesa_aug
+"امس كنت في المطعم and i tried their new dish , وكان very لذيذ .",positive,sesa_aug
+"yesterday كنت في restaurant and i tried their جديد dish , وكان مرة لذيذ .",positive,sesa_aug
+امس كان اليوم busy جدا في work .,negative,sesa_aug
+امس كان اليوم مشغول very في work .,negative,sesa_aug
+honestly ، البروجكت هذا مو شي بسيط ، بس ان شاء الله everything will be fine .,neutral,sesa_aug
+ما اقدر اصدق اني نسيت ال password حقي في home .,negative,sesa_aug
+اليوم الجو كان حار very ، so i decided to stay indoors .,negative,sesa_aug
+today weather كان hot very ، so i decided to stay indoors .,negative,sesa_aug
+والله the traffic اليوم كان amazing !,negative,sesa_aug
+انا رايح السوق today عشان i need to buy some مشتريات .,neutral,sesa_aug
+انا going السوق اليوم عشان i need to buy some مشتريات .,neutral,sesa_aug
+شفت ال جديد فيلم في السينما الاسبوع اللي فات .,neutral,sesa_aug
+شفت ال new movie في cinema الاسبوع اللي فات .,neutral,sesa_aug
+"today weather very perfect , نمشي الكورنيش ؟",positive,sesa_aug
+"اليوم weather very perfect , نمشي الكورنيش ؟",positive,sesa_aug
+"today بعد الدوام , let's go to the mall for some shopping .",neutral,sesa_aug
+"today بعد الدوام , let's go to the مول for some shopping .",neutral,sesa_aug
+رحت market امس وكان very crowded .,negative,sesa_aug
+رحت للسوق امس وكان جدا زحمة .,negative,sesa_aug
+المشكلة انو ال زحمة today كان مرة bad .,negative,sesa_aug
+المشكلة انو ال زحمة اليوم كان very bad .,negative,sesa_aug
+خلاص ، let's go للمطعم new اللي فتح قريب .,neutral,sesa_aug
+لا تنسي تحضر ال presentation بكره عشان ال مدير يبغي يشوف progress .,neutral,sesa_aug
+today weather perfect for a picnic .,positive,sesa_aug
+انا مره تعبان اليوم .,negative,sesa_aug
+انا مره tired today .,negative,sesa_aug
+اليوم كان طويل ، so i decided to relax with a فيلم .,neutral,sesa_aug
+اليوم كان long ، so i decided to relax with a فيلم .,neutral,sesa_aug
+كيف حالك اليوم ؟ انا كنت thinking about our plans for the weekend .,neutral,sesa_aug
+الدراسة في الجامعة ممتعة because i get to meet new people and learn جديد things .,positive,sesa_aug
+الدراسة في الجامعة ممتعة عشان i get to meet جديد people and learn جديد things .,positive,sesa_aug
+اكيد ، i’m going to the mall today عشان اشتري بعض الاشياء new .,neutral,sesa_aug
+sure ، i’m going to the مول today عشان اشتري بعض الاشياء new .,neutral,sesa_aug
+اليوم كان عندي اجتماع مع manager ، وبصراحة كانت ملاحظاته very beneficial لتطوير المشروع .,positive,sesa_aug
+today كان عندي اجتماع مع manager ، وبصراحة كانت ملاحظاته جدا beneficial لتطوير المشروع .,positive,sesa_aug
+"اليوم weather كان very hot , so we decided to stay indoors and watch a movie .",neutral,sesa_aug
+i was thinking go market ولكن i decided to stay home.,neutral,sesa_aug
+خليني اشيك علي ال schedule حقي اليوم .,neutral,sesa_aug
+المساء كان لطيف جدا عشان the weather was perfect for a walk .,positive,sesa_aug
+المساء كان لطيف very because the weather was perfect for a walk .,positive,sesa_aug
+"اليوم كان weather حار very , so i decided to stay home and watch netflix .",neutral,sesa_aug
+انا اليوم ما عندي اي meetings ، بس must finish ال reports .,neutral,sesa_aug
+والله ما اقدر اروح للدوام today عشان i'm feeling sick .,negative,sesa_aug
+والله ما اقدر اروح للدوام اليوم عشان i'm feeling sick .,negative,sesa_aug
+today ناقشت مشروع ال final مع الدكتور .,neutral,sesa_aug
+انا مرا tired عشان i stayed up all night studying .,negative,sesa_aug
+انا honestly احب الويكند trips لانها تريحني من ضغط work .,positive,sesa_aug
+انا honestly احب الويكند trips لانها تريحني من ضغط الشغل .,positive,sesa_aug
+today رح go to the mall عشان نشتري اشياء جديدة .,neutral,sesa_aug
+today رح go to the مول عشان نشتري اشياء جديدة .,neutral,sesa_aug
+اليوم بعد work ، i plan to go to the مول مع friends .,neutral,sesa_aug
+مرتاح مع ال job new ، very !,positive,sesa_aug
+والله الميتنج كان very productive اليوم .,positive,sesa_aug
+الكلاس كان اليوم جدا interesting !,positive,sesa_aug
+class كان اليوم جدا interesting !,positive,sesa_aug
+sure ، let's meet up عند الكوفي اليوم بعد الظهر .,neutral,sesa_aug
+اكيد ، let's meet up عند coffee اليوم بعد الظهر .,neutral,sesa_aug
+اليوم انا very busy وما اقدر اروح ال mall .,negative,sesa_aug
+today انا very busy وما اقدر go ال mall .,negative,sesa_aug
+دخلت restaurant ولقيت انه their menu was very diverse and interesting .,positive,sesa_aug
+والله امس كنت بالسوق شفت new collection رهيب !,positive,sesa_aug
+والله امس كنت بالسوق saw جديد collection amazing !,positive,sesa_aug
+yesterday كنا رايحين mall لان كان عندهم a huge sale .,neutral,sesa_aug
+انا دايما احب go the مول مع friends .,positive,sesa_aug
+امس انا رحت للسوق and bought some fresh vegetables عشان اعمل dinner for my family .,neutral,sesa_aug
+امس انا went للسوق and bought some fresh vegetables عشان اعمل عشاء for my عائلة .,neutral,sesa_aug
+الجو today so حلو and cool ، وش رايك نطلع نسوي something fun ؟,positive,sesa_aug
+الجو today so nice and cool ، وش رايك نطلع نسوي something ممتع ؟,positive,sesa_aug
+كان يوم طويل بالشغل ، so i'm really exhausted right الحين .,negative,sesa_aug
+كان يوم long بالشغل ، so i'm really exhausted right الحين .,negative,sesa_aug
+yesterday كنت going mall وفجاة i bumped into my old school friend .,neutral,sesa_aug
+امس كنت رايح mall وفجاة i bumped into my old school صديق .,neutral,sesa_aug
+"ro7t el مطعم 3ashan el reviews kanet betshokr fe el service, w fe3lan el waiter kan mo7taram gedan. el akl nafso kan ma2bool bas mesh 7aga testahel el price 5ales.",neutral,franco_synthetic_aug
+انا سويت الرياضة today وبعدين رحت اشرب coffee .,neutral,sesa_aug
+انا سويت الرياضة اليوم وبعدين went اشرب coffee .,neutral,sesa_aug
+الويكند هذا نبغي نروح cinema ونشوف the جديد فيلم .,neutral,sesa_aug
+weekend هذا نبغي go السينما ونشوف the جديد فيلم .,neutral,sesa_aug
+اليوم عندي meeting بعد الظهر واحتاج اجهز ال presentation قبل ما go .,neutral,sesa_aug
+today عندي اجتماع بعد الظهر واحتاج اجهز ال presentation قبل ما اروح .,neutral,sesa_aug
+امس كان عندي meeting مع ال الفريق وما خلصنا الا بعد العشاء .,neutral,sesa_aug
+yesterday كان عندي اجتماع مع ال الفريق وما خلصنا الا بعد العشاء .,neutral,sesa_aug
+انا tomorrow عندي meeting مهم مع ال مدير .,neutral,sesa_aug
+انا tomorrow عندي اجتماع مهم مع ال مدير .,neutral,sesa_aug
+اليوم حنفطر في starbucks لانه their قهوة is the best .,positive,sesa_aug
+طيب ، we'll meet at the مول بعدين نشوف a movie .,neutral,sesa_aug
+ليش ما نروح to the البحر بعد الدوام ؟,neutral,sesa_aug
+انا اليوم رحت to the beach عشان weather كان جدا جميل .,positive,sesa_aug
+انا today رحت to the beach عشان الجو كان very جميل .,positive,sesa_aug
+going اسوي presentation للشغل اليوم .,neutral,sesa_aug
+متي going come back البيت يا اخوي ؟,neutral,sesa_aug
+ما قدرت اروح mall امس because i was really تعبان .,negative,sesa_aug
+ما قدرت go للمول امس because i was فعلا تعبان .,negative,sesa_aug
+what's the plan today بعد الجامعة ؟,neutral,sesa_aug
+"اليوم الجو مره حار , let's go to the beach for some ممتع .",positive,sesa_aug
+"today weather very hot , let's go to the البحر for some ممتع .",positive,sesa_aug
+ابغي اطلب a pepperoni pizza for عشاء .,neutral,sesa_aug
+"today عندي كتير شغل , بس i’ll try to finish early .",neutral,sesa_aug
+today كان عندي a really busy schedule وما قدرت اسوي اي شيء .,negative,sesa_aug
+اليوم weather كان very hot وما قدرنا نطلع beach .,negative,sesa_aug
+today الجو كان جدا hot وما قدرنا نطلع beach .,negative,sesa_aug
+today كان hectic بالدوام وما قدرت finish كل الشغل .,negative,sesa_aug
+"today كنت busy في العمل , but i managed to finish early .",neutral,sesa_aug
+"اليوم كنت مشغول في العمل , بس i managed to finish early .",neutral,sesa_aug
+انا going mall نبغي نتقهوي وناخذ لنا break .,neutral,sesa_aug
+انا going مول نبغي نتقهوي وناخذ لنا break .,neutral,sesa_aug
+انا رايح المول عشان buy جديد shoes .,neutral,sesa_aug
+انا رايح mall عشان buy new shoes .,neutral,sesa_aug
+sure there's a lot we need to discuss before الفعالية تبدا اليوم .,neutral,sesa_aug
+"life في السعودية it's quite interesting , خاصة لما تتعرف علي ناس جدد .",positive,sesa_aug
+"شفت الفايل اللي ارسلته لي yesterday , it was فعلا helpful .",positive,sesa_aug
+"شفت الفايل اللي ارسلته لي امس , it was فعلا helpful .",positive,sesa_aug
+today رحت المول وكان المكان super زحمة .,negative,sesa_aug
+today went mall وكان المكان super crowded .,negative,sesa_aug
+اليوم عندي meeting مع manager والصراحة انا شوية stressed .,negative,sesa_aug
+today عندي اجتماع مع المدير والصراحة انا شوية stressed .,negative,sesa_aug
+i’m so تعبان الحين وتوني راجع من السفر .,negative,sesa_aug
+كانت الحفلة amazing ، الكل كان having a great وقت !,positive,sesa_aug
+كانت party amazing ، الكل كان having a ممتاز time !,positive,sesa_aug
+today كان عندي a جدا productive day in the مكتب .,positive,sesa_aug
+انا كنت في the mall امس واشتريت some new احذية .,neutral,sesa_aug
+انا كنت في the مول امس واشتريت some new احذية .,neutral,sesa_aug
+انا رايح المول اليوم for some shopping .,neutral,sesa_aug
+انا going mall today for some shopping .,neutral,sesa_aug
+honestly ، انا خايف about tomorrow's meeting .,negative,sesa_aug
+اليوم كان very hectic في work ، وبعدين قررت اروح لكافي واسترخي .,negative,sesa_aug
+we went to the mall ومع الاسف كان traffic !,negative,sesa_aug
+we went to the مول ومع الاسف كان traffic !,negative,sesa_aug
+today كان عندي meeting مهم مع team .,neutral,sesa_aug
+اليوم كان عندي اجتماع important مع الفريق .,neutral,sesa_aug
+انا اليوم بشتغل remotely من home عشان it's more convenient .,neutral,sesa_aug
+sure ، خلينا go the new café اللي افتتحوه امس .,neutral,sesa_aug
+sure ، خلينا نروح the جديد café اللي افتتحوه yesterday .,neutral,sesa_aug
+yesterday saw فيلم new وكان honestly the best movie i've seen this year .,positive,sesa_aug
+"الجو اليوم was incredibly حار , وانا كنت ناوي swim لكنه كان مستحيل .",negative,sesa_aug
+"الجو today was incredibly hot , وانا كنت ناوي swim لكنه كان مستحيل .",negative,sesa_aug
+والله اليوم كان عندي اجتماع مع ال الفريق وزي ما توقعت everything went really well .,positive,sesa_aug
+والله today كان عندي اجتماع مع ال الفريق وزي ما توقعت everything went فعلا well .,positive,sesa_aug
+انا مره tired اليوم عشان i stayed up all night .,negative,sesa_aug
+دايما احب اروح to the البحر عشان weather يكون جميل ويخليني انسي كل همومي .,positive,sesa_aug
+دايما احب اروح to the البحر عشان الجو يكون جميل ويخليني انسي كل همومي .,positive,sesa_aug
+والله كنت جالس في home بس i decided to go out and have some fun .,neutral,sesa_aug
+ابغي buy a جديد سيارة بس الميزانية ما تسمح right الحين .,negative,sesa_aug
+اليوم عندي meeting مع مدير في المكتب .,neutral,sesa_aug
+اليوم عندي اجتماع مع manager في office .,neutral,sesa_aug
+انا going to the market عشان اشتري some vegetables .,neutral,sesa_aug
+انا going to the market عشان buy some vegetables .,neutral,sesa_aug
+بالليل نبغي go to the new cafe .,neutral,sesa_aug
+بالليل نبغي go to the جديد cafe .,neutral,sesa_aug
+today رحت السوق and bought some مشتريات for عشاء .,neutral,sesa_aug
+"والله كانت الويكند مررة حلوة , we had so much ممتع !",positive,sesa_aug
+today رحنا للمنتزه and we had a great وقت !,positive,sesa_aug
+اليوم went للمنتزه and we had a ممتاز وقت !,positive,sesa_aug
+وين going بكرة ؟ i’m thinking of driving to the البحر .,neutral,sesa_aug
+today جو الرياض was رائع !,positive,sesa_aug
+انا going ال supermarket بعدين بنمر ال coffee shop .,neutral,sesa_aug
+اليوم انا going to the grocery store after شغل .,neutral,sesa_aug
+yesterday went mall وشريت a فعلا حلو dress .,positive,sesa_aug
+yesterday went المول وشريت a فعلا حلو dress .,positive,sesa_aug
+اليوم weather كان مرة حار ، so i decided to stay البيت and relax .,neutral,sesa_aug
+اليوم الجو كان مرة حار ، so i decided to stay البيت and relax .,neutral,sesa_aug
+انا today going to the mall وناوي اشتري some جديد ملابس .,neutral,sesa_aug
+انا today going to the mall وناوي buy some جديد ملابس .,neutral,sesa_aug
+yesterday كنت قاعد اتكلم مع friend ، he said he was فعلا excited about the trip .,neutral,sesa_aug
+امس كنت قاعد اتكلم مع friend ، he said he was really excited about the trip .,neutral,sesa_aug
+والله i فعلا need a vacation ، الامور صارت جدا stressful .,negative,sesa_aug
+من جدك you think بتخلص كل الشغل today ؟,negative,sesa_aug
+من جدك you think بتخلص كل work today ؟,negative,sesa_aug
+ما اقدر اجي اليوم because i'm فعلا busy with شغل .,negative,sesa_aug
+ما اقدر اجي today because i'm فعلا مشغول with work .,negative,sesa_aug
+"اليوم بعد work , i plan to go to the سوق to buy some fresh vegetables .",neutral,sesa_aug
+المشروع new it's very challenging بس ان شاء الله ننجح .,neutral,sesa_aug
+project new it's جدا challenging بس ان شاء الله ننجح .,neutral,sesa_aug
+اليوم رحت to the مول واشتريت a new pair of shoes .,neutral,sesa_aug
+today رحت to the mall واشتريت a new pair of احذية .,neutral,sesa_aug
+تراني جدا excited عشان الحفل today !,positive,sesa_aug
+تراني very excited عشان الحفل today !,positive,sesa_aug
+today كنت مره busy بالشغل وما كان عندي وقت ابدا للراحة .,negative,sesa_aug
+اليوم كنت very مشغول بالشغل وما كان عندي وقت ابدا للراحة .,negative,sesa_aug
+والله البروجكت حقنا كان رائع والكل حب الفكرة !,positive,sesa_aug
+yesterday ضاع مني الجوال وجاني احساس it's gonna be a long day .,negative,sesa_aug
+i can't believe راح نسافر tomorrow dubai .,positive,sesa_aug
+today رحنا to the مول وما لقينا parking !,negative,sesa_aug
+جيت من العمل وانا so تعبان .,negative,sesa_aug
+جيت من work وانا so تعبان .,negative,sesa_aug
+كنا بنسوي shopping في the new مول اللي فتح قريب .,neutral,sesa_aug
+كنا بنسوي shopping في the جديد mall اللي فتح قريب .,neutral,sesa_aug
+امس كنت at the مول وقابلت صديقي اللي ما شفته من زمان .,neutral,sesa_aug
+انا احب to go to the mall عشان اتسوق with my اصحاب .,positive,sesa_aug
+انا احب to go to the مول عشان اتسوق with my friends .,positive,sesa_aug
+"el ma2as tal3 aktar shwaya men elly kont metwaqa3ah, w ana ba7ot feeh el لابتوب w el sha7en w lessa feh makan le 7agat tanya.",positive,franco_synthetic_aug
+مباراة today كانت exciting مررة !,positive,sesa_aug
+والله i forgot my keys في home !,negative,sesa_aug
+yesterday كنت بالرياض وما لقيت ولا single parking spot .,negative,sesa_aug
+خلصت work وقررت اروح to the mall today .,neutral,sesa_aug
+finished work وقررت go to the مول today .,neutral,sesa_aug
+امس كنت في ال park مع friends وجربنا new game .,neutral,sesa_aug
+yesterday كنت في ال park مع friends وجربنا new game .,neutral,sesa_aug
+اليوم رح go للسينما because they are showing a new فيلم .,neutral,sesa_aug
+today رح go للسينما because they are showing a new فيلم .,neutral,sesa_aug
+رايح الملاهي with my اصحاب عشان نستانس هناك .,positive,sesa_aug
+والله the weather today is حار very !,negative,sesa_aug
+والله the الجو today is حار very !,negative,sesa_aug
+ليش ما نقعد برا ؟ the الجو is فعلا حلو اليوم .,positive,sesa_aug
+والله the زحمة كان horrible today .,negative,sesa_aug
+يلا نروح mall عشان i need to buy some groceries .,neutral,sesa_aug
+يلا نروح mall عشان i need to buy some مشتريات .,neutral,sesa_aug
+today رايحين نلعب bowling بعد ما نخلص الشغل .,neutral,sesa_aug
+اليوم رايحين to the مول with friends .,neutral,sesa_aug
+اليوم رايحين to the مول with اصحاب .,neutral,sesa_aug
+انا مرة جوعان ، ما اكلت from الصباح .,negative,sesa_aug
+امس كنت اتسوق في the مول وشريت new احذية .,neutral,sesa_aug
+"el laptop bag da 3ady, byefdal el لابتوب bas mesh feh 7ejaz ka2iy le el shawa7en aw el cables. law 3ayez 7aga aktar tanzeem betwadar 8air keda.",neutral,franco_synthetic_aug
+"اكيد ، i’ll be there by 7 , بس لازم finish شغلي الاول .",neutral,sesa_aug
+"sure ، i’ll be there by 7 , بس must اخلص work الاول .",neutral,sesa_aug
+sure ، i'm going to the mall بعد شوي .,neutral,sesa_aug
+اليوم كان جدا مشغول وما قدرت اخذ break .,negative,sesa_aug
+today كان جدا مشغول وما قدرت اخذ break .,negative,sesa_aug
+اليوم weather very حلو ، وقررت اروح للبحر بعد work .,positive,sesa_aug
+اليوم weather مرة حلو ، وقررت اروح للبحر بعد الدوام .,positive,sesa_aug
+خلاص ، انا going لل gym بعد الشغل .,neutral,sesa_aug
+اليوم انا very متحمس because we're going to the beach !,positive,sesa_aug
+today انا مره متحمس because we're going to the البحر !,positive,sesa_aug
+اليوم كان عندي اجتماع واتاخرت عشان traffic .,negative,sesa_aug
+انا اليوم جدا excited لاني حازور المعرض new .,positive,sesa_aug
+انا اليوم مشغول جدا ، so i'll have to cancel our اجتماع .,negative,sesa_aug
+انا today مشغول very ، so i'll have to cancel our اجتماع .,negative,sesa_aug
+yesterday كنت at the مول و شريت شوية ملابس new .,neutral,sesa_aug
+today الجو مرة حار برا !,negative,sesa_aug
+today weather very hot برا !,negative,sesa_aug
+today كانت مرة مشغول في work .,negative,sesa_aug
+yesterday كان عندي اجتماع مع المدير وعطاني feedback مره مفيد .,positive,sesa_aug
+yesterday كان عندي اجتماع مع manager وعطاني feedback very مفيد .,positive,sesa_aug
+"امس , i went to the mall عشان buy some new shoes .",neutral,sesa_aug
+"امس , i went to the mall عشان اشتري some جديد shoes .",neutral,sesa_aug
+طيب ، انا اليوم عندي اجتماع الساعة ثنتين .,neutral,sesa_aug
+يا جماعة ، لا تنسون انه عندنا meeting tomorrow !,neutral,sesa_aug
+today الجو كان so حار ، يعني ما قدرنا نطلع برا .,negative,sesa_aug
+والله today كنت ادرس لل final exam حقي في starbucks .,neutral,sesa_aug
+تصدق ما راح اقدر احضر ال meeting today .,negative,sesa_aug
+تصدق ما راح اقدر احضر ال اجتماع اليوم .,negative,sesa_aug
+والله class كان very interesting اليوم !,positive,sesa_aug
+والله ياخي yesterday كنت tired مره .,negative,sesa_aug
+والله ياخي امس كنت tired very .,negative,sesa_aug
+رح go للسوبرماركت بعدين i'll meet you at 5 .,neutral,sesa_aug
+روحت السوق اليوم to buy some مشتريات .,neutral,sesa_aug
+روحت market today to buy some مشتريات .,neutral,sesa_aug
+والله امس كان احلي يوم في حياتي !,positive,sesa_aug
+ما عندي وقت today عشان عندي اجتماع مهم .,neutral,sesa_aug
+ما عندي time today عشان عندي اجتماع important .,neutral,sesa_aug
+بالله انت شوفت the جديد movie اللي نزل الاسبوع اللي فات ؟,neutral,sesa_aug
+انا رايح للسوق عشان i need some groceries .,neutral,sesa_aug
+انا رايح market because i need some مشتريات .,neutral,sesa_aug
+انا قررت اشتري a جديد laptop هذا الاسبوع .,neutral,sesa_aug
+صراحة انا رحت mall امس وكان مرة crowded .,negative,sesa_aug
+صراحة انا went المول yesterday وكان very زحمة .,negative,sesa_aug
+اليوم weather very حار !,negative,sesa_aug
+اليوم الجو very hot !,negative,sesa_aug
+ما went work اليوم عشان كنت تعبان .,negative,sesa_aug
+today كنت في الهايبرماركت and i found some really good deals on electronics .,positive,sesa_aug
+yesterday رحت للسوبرماركت to buy some groceries .,neutral,sesa_aug
+yesterday went للسوبرماركت to buy some groceries .,neutral,sesa_aug
+yesterday كان عندي اجتماع with my اصحاب في الكافيه .,neutral,sesa_aug
+والله اليوم i’m feeling so lazy ما ابغي اسوي شي .,negative,sesa_aug
+finished شغلي وانا رايح starbucks اجيب قهوة .,neutral,sesa_aug
+finished شغلي وانا رايح starbucks اجيب coffee .,neutral,sesa_aug
+متي راح نقدر نشوف the جديد فيلم ؟,neutral,sesa_aug
+today we're going to the مول عشان نشوف the جديد collection .,neutral,sesa_aug
+تراني مضغوط اليوم عندي اجتماع مع manager .,negative,sesa_aug
+تراني مضغوط today عندي اجتماع مع manager .,negative,sesa_aug
+انا going to the market with my اصحاب عشان نشتري some مشتريات .,neutral,sesa_aug
+today كان مره حلو عشان the weather was just perfect .,positive,sesa_aug
+today كان very nice because the weather was just perfect .,positive,sesa_aug
+اليوم الكلاس كان فعلا interesting وحبيت النقاش مع الدكتور .,positive,sesa_aug
+today class كان فعلا interesting وحبيت النقاش مع الدكتور .,positive,sesa_aug
+"weather today nice , let's go for a walk !",positive,sesa_aug
+yesterday شفت movie وكان honestly one of the best movies i've ever seen .,positive,sesa_aug
+بالويكند كان عندي اجتماع مع الفريق وكل شي كان perfect !,positive,sesa_aug
+اليوم كنت at the مول وشفت a جديد محل للازياء .,neutral,sesa_aug
+تري the wifi مو شغال today .,negative,sesa_aug
+امس went ل مطعم وجربت the new dish .,neutral,sesa_aug
+هادي الفكرة مرة great ، بس لازم نسويها quickly .,positive,sesa_aug
+هادي idea very great ، بس must نسويها quickly .,positive,sesa_aug
+كنا نسولف وفجاة سمعنا صوت جدا loud .,negative,sesa_aug
+place هذا is فعلا beautiful وخاصة في الشتاء .,positive,sesa_aug
+"i’m running late , car ما اشتغلت !",negative,sesa_aug
+كان عندي meeting today وكان very productive الحمد لله .,positive,sesa_aug
+كان عندي اجتماع today وكان جدا productive الحمد لله .,positive,sesa_aug
+honestly ، i think the best thing نسويه هو اننا نتعاون more closely to achieve our goals .,neutral,sesa_aug
+today كان very مشغول وما كان عندي time اخلص كل ال tasks .,negative,sesa_aug
+today كان very busy وما كان عندي time finish كل ال tasks .,negative,sesa_aug
+today عندي meeting مع الفريق and we need to finalize the مشروع by نهاية الاسبوع .,neutral,sesa_aug
+اليوم عندي اجتماع مع الفريق and we need to finalize the مشروع by نهاية الاسبوع .,neutral,sesa_aug
+انا كنت في الرياض امس and it was فعلا exciting .,positive,sesa_aug
+يلا نروح mall ، i heard they have great sales today !,neutral,sesa_aug
+يلا go mall ، i heard they have ممتاز sales اليوم !,neutral,sesa_aug
+today كنت افكر in applying for a جديد job .,neutral,sesa_aug
+اليوم كنت افكر in applying for a جديد job .,neutral,sesa_aug
+"حياك الله في السعودية , would you like some قهوة ?",neutral,sesa_aug
+yesterday كنت في the mall مع اصحابي وضحكنا كثير .,positive,sesa_aug
+yesterday كنت في the mall مع friends وضحكنا كثير .,positive,sesa_aug
+today كانت عندي meeting مع manager وهو كان very impressed بالافكار الجديدة .,positive,sesa_aug
+اليوم كانت عندي meeting مع المدير وهو كان جدا impressed بالافكار new .,positive,sesa_aug
+today رحت للسوبرماركت and bought some مشتريات for the week .,neutral,sesa_aug
+اليوم رحت للسوبرماركت and bought some مشتريات for the week .,neutral,sesa_aug
+وين بتروحي بعد ال اجتماع today ؟,neutral,sesa_aug
+"el لابتوب 3amal aktar mn elly kont mota5ayel fel sor3a, bas aktar men elly kont mota5ayel kaman fel se3r, w da khalany afakar marra tanya.",neutral,franco_synthetic_aug
+اليوم كنت جدا مشغول وما قدرت اروح للموعد .,negative,sesa_aug
+اليوم كنت very مشغول وما قدرت go للموعد .,negative,sesa_aug
+"الجو اليوم is really nice , ومناسب انك تقضي وقتك with اصحاب .",positive,sesa_aug
+"الجو today is really حلو , ومناسب انك تقضي وقتك with اصحاب .",positive,sesa_aug
+كان day طويل في ال office ، بس الحمد لله خلصت كل ال tasks .,positive,sesa_aug
+كان يوم long في ال مكتب ، بس الحمد لله finished كل ال tasks .,positive,sesa_aug
+today meeting حقنا في المكتب الساعة 3 pm .,neutral,sesa_aug
+ما عندك idea how exciting this project is .,positive,sesa_aug
+today عندي اجتماع وبعدين بروح عند اهلي .,neutral,sesa_aug
+i love visiting الرياض during the winter because الطقس يكون جميل very .,positive,sesa_aug
+ايش رايك in trying that new مطعم اللي فتح قريب من بيتنا ؟,neutral,sesa_aug
+ايش رايك in trying that جديد مطعم اللي فتح قريب من بيتنا ؟,neutral,sesa_aug
+والله ، i فعلا enjoyed the concert yesterday .,positive,sesa_aug
+honestly ، انا very happy to see you هنا في الرياض .,positive,sesa_aug
+honestly ، انا مرة happy to see you هنا في الرياض .,positive,sesa_aug
+اليوم عندي مشغول schedule وما اقدر اطلع معاكم,negative,sesa_aug
+الحين we’re going to the سوق عشان buy some groceries .,neutral,sesa_aug
+طيب ، خلينا نروح mall بعدين نبدا ال shopping .,neutral,sesa_aug
+طيب ، خلينا go mall بعدين نبدا ال shopping .,neutral,sesa_aug
+ما راح اروح today عشان i'm too تعبان .,negative,sesa_aug
+ما راح go today عشان i'm too tired .,negative,sesa_aug
+very تعبت اليوم في work ، so i'm planning to just relax at البيت tonight .,neutral,sesa_aug
+today كان عندي a really busy schedule because كان عندي meetings طول اليوم .,neutral,sesa_aug
+today كان عندي a really مشغول schedule because كان عندي meetings طول today .,neutral,sesa_aug
+والله هذا ال الويكند عندنا family gathering in riyadh .,neutral,sesa_aug
+والله هذا ال الويكند عندنا عائلة gathering in riyadh .,neutral,sesa_aug
+انا going السوق later today because i need to buy بعض الاشياء .,neutral,sesa_aug
+انا رايح السوق later اليوم because i need to buy بعض الاشياء .,neutral,sesa_aug
+روحنا للمول امس وكان زحمة very .,negative,sesa_aug
+yesterday كنا نسوي شوبينق في mall وفجاة بدات heavy rain !,neutral,sesa_aug
+yesterday كنا نسوي شوبينق في المول وفجاة بدات heavy rain !,neutral,sesa_aug
+"i'm feeling tired , بس لازم finish الشغل قبل الويكند .",negative,sesa_aug
+"i'm feeling تعبان , بس must اخلص work قبل weekend .",negative,sesa_aug
+finished my homework وكان really difficult بس الحمد لله .,neutral,sesa_aug
+انا اليوم i feel really tired لان النوم كان very قليل .,negative,sesa_aug
+yesterday ، رحنا to the mall وبعدين we watched a فيلم .,neutral,sesa_aug
+yesterday ، went to the mall وبعدين we watched a فيلم .,neutral,sesa_aug
+sure ، i will call you بعد ما اوصل البيت .,neutral,sesa_aug
+اليوم الجو ممتاز ، and i'm feeling فعلا good .,positive,sesa_aug
+today الجو great ، and i'm feeling really good .,positive,sesa_aug
+اليوم meeting كان very productive !,positive,sesa_aug
+انا going للمطعم because i heard their kabsa is outstanding .,positive,sesa_aug
+خليتني nervous very لما شفتك فجاة .,negative,sesa_aug
+اليوم الجو مرة حار ، ما قدرت اطلع من البيت .,negative,sesa_aug
+اليوم weather مرة حار ، ما قدرت اطلع من home .,negative,sesa_aug
+"el مطعم kan za7ma w el waiting wa2to kan taweel, bas el akl nafso kan 3ady",neutral,franco_synthetic_aug
