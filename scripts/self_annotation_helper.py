@@ -17,7 +17,7 @@ URL_RE = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
 HANDLE_RE = re.compile(r"@\w+")
 EMAIL_RE = re.compile(r"\b[\w.+-]+@[\w-]+\.[\w.-]+\b")
 PHONE_RE = re.compile(r"\b(?:\+?\d[\d\s\-()]{7,}\d)\b")
-TOKEN_RE = re.compile(r"\w+|[^\w\s]", re.UNICODE)
+TOKEN_RE = re.compile(r"\d+:\d+|\w+(?:['’]\w+)*|[^\w\s]", re.UNICODE)
 
 
 def anonymize_text(text: str) -> str:

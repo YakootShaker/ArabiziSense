@@ -27,6 +27,22 @@ All models were trained and evaluated on the exact same leak-free splits (`data/
 
 ---
 
+## Self-Annotated Real-World Evaluation (OOD Test Set)
+
+51 manually collected, anonymized code-switched posts (`38` Reddit + `13` WhatsApp, `850` tokens), independently annotated by 2 team members (**Sentiment Cohen's $\kappa = 0.6688$**, **LID Cohen's $\kappa = 0.9366$**, **Normalization exact match `82.7%`**) and adjudicated into `data/self_annotated/sentences.csv` and `tokens.csv` (`results/self_annotated_eval/comparison.csv`):
+
+| Model | LID Macro-F1 | LID Switch-Point Acc | Sentiment Macro-F1 | Avg Macro-F1 |
+|---|---:|---:|---:|---:|
+| **Model 1:** Scratch Transformer | `0.886` | `80.0%` | `0.361` | `0.623` |
+| **Model 2:** XLM-R Separate | **`0.928`** | **`90.4%`** | `0.383` | `0.656` |
+| **Model 3:** Multitask XLM-R *(baseline)* | `0.902` | `86.4%` | `0.282` | `0.592` |
+| **Model 3:** Multitask XLM-R *(best: norm + chars)* | `0.917` | `87.2%` | **`0.455`** | **`0.686`** |
+
+- **Franco normalization on 552 real Franco tokens:** Rule/Lexicon = `44.9%`, Model 1 Seq2Seq = `40.4%`.
+- **OOD domain-shift insight:** LID transfers cleanly (`0.886–0.928`), while Sentiment drops across all models on real noisy/sarcastic Franco compared to synthetic training data — where **Model 3 (`norm + chars`)** achieves the strongest generalization (`0.455` vs. `0.282` baseline and `0.383` Model 2).
+
+---
+
 ## Repository Structure
 
 ```text
@@ -39,7 +55,8 @@ ArabiziSense/
 │   └── PROJECT_SPEC.md                    # Complete Option 1 specification & rubric
 │
 ├── scripts/
-│   └── self_annotation_helper.py          # Prepare annotation sheets, validate labels, compute Cohen's kappa
+│   ├── self_annotation_helper.py          # Prepare annotation sheets, validate labels, compute Cohen's kappa
+│   └── evaluate_self_annotated.py         # Evaluate Models 1, 2, 3 + normalizers on self-annotated OOD test set
 │
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb          # Step 1: Dataset quality checks & EDA visualizations
@@ -59,7 +76,8 @@ ArabiziSense/
     ├── eda_figures/                       # 13 EDA visualizations from notebook 01
     ├── model1_transformer/                # Model 1 checkpoints, loss curves, hyperparam & ablation CSVs
     ├── model2_xlmr/                       # Model 2 loss curves, tokenizer plot, hyperparam & ablation CSVs
-    └── model3_multitask/                  # Model 3 loss curves, comparison chart, multiseed & ablation CSVs
+    ├── model3_multitask/                  # Model 3 loss curves, comparison chart, multiseed & ablation CSVs
+    └── self_annotated_eval/               # 3-model + normalizer evaluation on the 51-post self-annotated set
 ```
 
 > **Note on large checkpoints:** Multi-gigabyte pretrained weights (`.safetensors`, `results/model2_xlmr/*.pt`, `results/model3_multitask/*.pt`) are ignored via `.gitignore` and stored separately (e.g., Google Drive) for live demos. All notebooks auto-detect the repository root whether run locally or on Google Colab.
@@ -87,5 +105,5 @@ Run notebooks in order (`01` → `05`). For `04_model2_xlmr.ipynb` and `05_model
 - [x] Model 1: Pure PyTorch Transformer + Seq2Seq normalizer (`03`)
 - [x] Model 2: Fine-tuned XLM-R + character features (`04`)
 - [x] Model 3: Multitask XLM-R + unified 3-model comparison (`05`)
-- [ ] Self-annotated sample (`data/self_annotated/sentences.csv`, `tokens.csv`, and Cohen's $\kappa$)
+- [x] Self-annotated sample (`data/self_annotated/sentences.csv`, `tokens.csv`, Cohen's $\kappa$, and 3-model OOD evaluation in `results/self_annotated_eval/`)
 - [ ] 8-section written report, presentation slides, and live demo

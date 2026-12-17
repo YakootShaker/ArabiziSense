@@ -1,0 +1,23 @@
+{
+  "n_sentences": 51,
+  "n_tokens": 850,
+  "sources": {
+    "reddit": 38,
+    "whatsapp": 13
+  },
+  "sentiment_raw_agreement": 0.7843137254901961,
+  "sentiment_cohen_kappa": 0.6688311688311688,
+  "lid_raw_agreement": 0.971764705882353,
+  "lid_cohen_kappa": 0.9365971307093662,
+  "normalization_exact_agreement": 0.8270588235294117,
+  "adjudicated_sentiment_dist": {
+    "neutral": 23,
+    "negative": 15,
+    "positive": 13
+  },
+  "adjudicated_lid_dist": {
+    "Arabic": 617,
+    "English": 155,
+    "Other": 78
+  }
+}
