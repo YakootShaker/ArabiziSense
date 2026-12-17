@@ -1,0 +1,47 @@
+# Large pretrained checkpoints, weights, and saved Hugging Face tokenizers
+*.safetensors
+*.bin
+*.ckpt
+*.h5
+*.onnx
+results/model2_xlmr/*.pt
+results/model2_xlmr/best_lid/
+results/model2_xlmr/best_sent/
+results/model2_xlmr/tokenizer_chars/
+results/model3_multitask/*.pt
+results/model3_multitask/tokenizer/
+
+# Temporary bundles & archives
+colab_data.zip
+*.zip
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# Jupyter & Colab artifacts
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Logs, caches & temporary files
+*.log
+*.tmp
+.cache/
+.pytest_cache/
+wandb/
+runs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
